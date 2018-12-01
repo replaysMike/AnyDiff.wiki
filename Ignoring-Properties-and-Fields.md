@@ -20,8 +20,8 @@ public class MyComplexObject
 You can also pass a list of property/field names by string:
 
 ```csharp
-var object1 = new MyComplexObject(1, "A string", new Point(10, 20));
-var object2 = new MyComplexObject(1, "A different string", new Point(50, 100));
+var object1 = new MyComplexObject(1, "A string", new Location(49.282730, -123.120735));
+var object2 = new MyComplexObject(1, "A different string", new Location(40.712776, -74.005974));
 // ignore the Name and Location properties by name
 var diff = object1.Diff(object2, "Name", "Location");
 Assert.AreEqual(diff.Count, 0);
@@ -30,24 +30,34 @@ public class MyComplexObject
 {
   public int Id { get; }
   public string Name { get; }
-  public Point Location { get; }
+  public Location Location { get; }
+}
+public class Location
+{
+  public double Latitude { get; }
+  public double Longitude { get; }
 }
 ```
 
 Ignoring by the full path to a property/field:
 
 ```csharp
-var object1 = new MyComplexObject(1, "A string", new Point(10, 20));
-var object2 = new MyComplexObject(1, "A different string", new Point(50, 20));
-// ignore the Name and Location.X property specifically by path
-var diff = object1.Diff(object2, ".Name", ".Location.X");
+var object1 = new MyComplexObject(1, "A string", new Location(49.282730, -123.120735));
+var object2 = new MyComplexObject(1, "A different string", new Location(40.712776, -123.120735));
+// ignore the Name and Location.Latitude property specifically by path
+var diff = object1.Diff(object2, ".Name", ".Location.Latitude");
 Assert.AreEqual(diff.Count, 0);
 
 public class MyComplexObject
 {
   public int Id { get; }
   public string Name { get; }
-  public Point Location { get; }
+  public Location Location { get; }
+}
+public class Location
+{
+  public double Latitude { get; }
+  public double Longitude { get; }
 }
 ```
 
