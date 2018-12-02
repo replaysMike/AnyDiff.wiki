@@ -4,3 +4,6 @@ Basics
 * [Basic Usage](https://github.com/replaysMike/AnyDiff/wiki/Basic-Usage)
 * [Custom Type Converters](https://github.com/replaysMike/AnyDiff/wiki/Type-Conversion)
 * [Ignore Property/Field](https://github.com/replaysMike/AnyDiff/wiki/Ignoring-Properties-Fields)
+
+Advanced
+* [Comparing Differently Typed Objects](https://github.com/replaysMike/AnyDiff/wiki/Objects-of-different-type)
