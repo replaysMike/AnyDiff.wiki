@@ -66,6 +66,7 @@ Ignoring by attribute is supported by any of these attributes: `[IgnoreDataMembe
 ```csharp
 var object1 = new MyComplexObject(1, "A string");
 var object2 = new MyComplexObject(1, "A different string");
+var diff = object1.Diff(object2);
 Assert.AreEqual(diff.Count, 0);
 
 public class MyComplexObject
@@ -74,4 +75,15 @@ public class MyComplexObject
   [IgnoreDataMember]
   public string Name { get; }
 }
+```
+
+### Disabling attribute ignores
+
+It may be desired to ignore attributes when performing a diff, especially in scenarios with pre-existing attributes put in place for other reasons. To disable ignore attributes from being checked:
+
+```csharp
+var object1 = new MyComplexObject(1, "A string");
+var object2 = new MyComplexObject(1, "A different string");
+var diff = object1.Diff(object2, options.DisableIgnoreAttributes);
+Assert.AreEqual(diff.Count, 1);
 ```
