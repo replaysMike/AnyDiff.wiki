@@ -2,7 +2,7 @@ Basics
 
 * [Home](https://github.com/replaysMike/AnyDiff/wiki)
 * [Basic Usage](https://github.com/replaysMike/AnyDiff/wiki/Basic-Usage)
-* [Ignore Property/Field](https://github.com/replaysMike/AnyDiff/wiki/Ignoring-Properties-Fields)
+* [Ignore Property/Field](https://github.com/replaysMike/AnyDiff/wiki/Ignoring-Properties-and-Fields)
 * [Comparison Options](https://github.com/replaysMike/AnyDiff/wiki/Comparison-Options)
 
 Advanced
