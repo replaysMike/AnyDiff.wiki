@@ -8,3 +8,4 @@ Basics
 Advanced
 * [Comparing Differently Typed Objects](https://github.com/replaysMike/AnyDiff/wiki/Objects-of-different-type)
 * [Custom Type Converters](https://github.com/replaysMike/AnyDiff/wiki/Type-Conversion)
+* [Comparing Collections](https://github.com/replaysMike/AnyDiff/wiki/Comparing-Collections)
