@@ -1,4 +1,4 @@
-To ignore properties/fields for a diff there are several options. You can do so explicitly, or using decoration by attributes. If you want to perform the opposite by only performing a diff on specified properties see [Diff-Only-Specified-Properties](https://github.com/replaysMike/AnyDiff/wiki/Diff-Only-Specified-Properties)
+To ignore properties/fields for a diff there are several options. You can do so explicitly, or using decoration by attributes. If you want to perform the opposite by only performing a diff on specified properties see [Diff Only Specified Properties](https://github.com/replaysMike/AnyDiff/wiki/Diff-Only-Specified-Properties)
 
 Explicit property ignores using lambda syntax:
 
