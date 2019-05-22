@@ -1,6 +1,6 @@
-### Inclusion of Properties
-
 AnyDiff also supports processing of specific properties if you don't want to diff the entire object. This works using the same syntax as ignoring properties but passing a different ComparisonOptions. In the example below, only the properties `Id` and `Name` will be compared.
+
+If you wish to ignore specified properties, please see [Ignoring-Properties-and-Fields](https://github.com/replaysMike/AnyDiff/wiki/Ignoring-Properties-and-Fields)
 
 ```csharp
 var object1 = new MyComplexObject(1, "A string", true);
