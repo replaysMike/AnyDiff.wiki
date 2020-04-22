@@ -1,4 +1,4 @@
-AnyDiff also supports processing of specific properties if you don't want to diff the entire object. This works using the same syntax as ignoring properties but passing a different ComparisonOptions. In the example below, only the properties `Id` and `Name` will be compared.
+AnyDiff also supports processing of specific properties if you don't want to diff the entire object. This works using the same syntax as ignoring properties but passing the `IncludeList` ComparisonOptions flag. In the example below, only the properties `Id` and `Name` will be compared.
 
 If you wish to ignore specified properties, please see [Ignore Property/Field](https://github.com/replaysMike/AnyDiff/wiki/Ignoring-Properties-and-Fields)
 
